@@ -1,2 +1,19 @@
-# song-recommender-system
-A Streamlit-based song recommender system that suggests similar songs using cosine similarity and allows users to play tracks via YouTube.
+# 🎵 Song Recommender System
+
+A machine learning based song recommender built using Streamlit.
+
+## Features
+- Search songs
+- Get recommendations
+- Play songs on YouTube
+- Song thumbnails
+- Sidebar controls
+
+## Tech Stack
+- Python
+- Streamlit
+- Pandas
+- Scikit-learn
+
+## Run locally
+streamlit run app.py
